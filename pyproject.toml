@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scholar-verify"
+version = "0.1.0"
+description = "Verify scholarly references against official APIs (PubMed, Europe PMC, OpenAlex, Crossref, Semantic Scholar, ClinicalTrials.gov, ORCID). No aggregator, no API key required."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Lingshu Sun" }]
+keywords = ["literature-search", "doi", "pubmed", "crossref", "openalex", "retraction", "clinical-trials", "bibliometrics"]
+dependencies = []
+
+[project.scripts]
+scholar-verify = "scholar_verify:main"
+
+[tool.setuptools]
+py-modules = ["scholar_verify"]
